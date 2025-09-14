@@ -38,5 +38,4 @@ This command will launch the CSV-AI app in your default web browser. You can the
 ## Feedback and Contributions
 If you have any feedback, suggestions, or issues related to CSV-AI, please open an issue on the GitHub repository. Contributions are also welcome! If you would like to contribute to CSV-AI, please follow the guidelines outlined in the Contribution Guidelines.
 
-## License
-CSV-AI is licensed under the MIT License.
+
